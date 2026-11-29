@@ -4,8 +4,7 @@
   - Bye Bye Kash, Two's Company, Ancestors, Zonky Flay (scores), Tin Cat, solo, Theme Music
 - [ ] Update code/works page
 - [ ] Consider rethinking shows page for symmetry
-- [ ] set up prettier
-
+- [ ] set up prettier, Stylelint, et al.
 - [ ] set up automatic rebuilds to move stale shows to "gone down"
   - GitHub Actions, Netlify Scheduled Functions, and Cloudflare Cron Triggers all do daily
   - lightweight check to see if we're out of date and trigger a build
@@ -13,6 +12,9 @@
   - Expose the published build date so the checker can tell whether a rebuild is needed.
   - Verify boundary cases: lastDate is today/yesterday, no upcoming shows, and a failed or missed run.
   - Run the check at 12:30 AM in Pacific/Pago_Pago (UTC-11) – see `shows.ts`.
+- [ ] replace `date-fns` with native `Date`
+  - Temporal offers no significant advantage for our current use cases.
+- [ ] extract `Article` or `BlogPost` from `words/[slug].ts` pages.
 - green stuff
   - metrics as of 2026-11-24
     - Ecograder https://ecograder.com/pro/report/93724012-5e25-441f-9d48-fa8158fa3c22/combined
