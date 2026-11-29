@@ -34,6 +34,9 @@
   - 2026-11-24: Lighthouse 88 (compare with before color audit)
   - [x] works non-link
   - [x] no main landmark on home page (or elsewhere)
+  - [x] links only distinguished by color: shows page, words page, probably more
+  - [ ] ask `better-accessibility`
+  - [ ] actually test (e.g., `arts/works` needs help)
 - [ ] security audit
   - yarn npm audit --all --recursive
 - [ ] Link between corresponding code/arts pages (right now the sidebar

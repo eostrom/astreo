@@ -239,6 +239,11 @@ a {
   }
 }
 
+.main:not(.display-only) a {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
 a.tk {
   color: var(--placeholder-link-color);
 }
