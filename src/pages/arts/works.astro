@@ -1,0 +1,208 @@
+---
+import ArtsGrid from '../../layouts/ArtsGrid.astro'
+import ShowsList from '../../components/ShowsList.astro'
+import {getShowGroups} from '../../utils/shows'
+
+const {comingUp} = await getShowGroups()
+---
+
+<ArtsGrid title="arts[works]">
+  <h1>works</h1>
+
+  <section>
+    <h2>coming up</h2>
+    <p>
+      Most of my art these days is made in person, in a room. The only way to
+      see it is to be in the room with me. Here's what's coming up (in
+      Minnesota, unless otherwise noted).
+    </p>
+
+    <ShowsList shows={comingUp} />
+    <p>
+      For a partial archive of past performances, check out the{' '}
+      <a href="/arts/shows">shows page.</a>
+    </p>
+  </section>
+
+  <section>
+    <h2>gone down</h2>
+    <section>
+      <h3>improv</h3>
+      <p>
+        Improv is best experienced in the room where it happens, but there are a
+        few videos out there.
+      </p>
+
+      <figure>
+        <iframe
+          width="560"
+          height="315"
+          src="https://www.youtube.com/embed/xQjzXxcF5nU?si=oGU63aAH6pl6QL_J"
+          title="Ancestors by the Liverpool Improvisation Festival Ensemble on YouTube"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+        ></iframe>
+        <figcaption>
+          I was in the ensemble that performed <cite>Ancestors</cite> at the{' '}
+          <a href="https://www.liverpoolimprovfestival.com/">
+            Liverpool Improvisation Festival
+          </a>{' '}
+          in 2026.
+        </figcaption>
+      </figure>
+    </section>
+
+    <section>
+      <h3>instrumentals</h3>
+      <p>
+        I compose, perform, and improvise original scores for scripted and
+        unscripted theater, for film, and for nothing but your own thoughts.
+      </p>
+
+      <figure>
+        <iframe
+          width="560"
+          height="315"
+          src="https://www.youtube.com/embed/3NmtyOvRlJE?si=u_FWJRj0duTH3G_G&amp;start=1794"
+          title="Star Trek: The Next Improvisation at Convergence 2026 on YouTube"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+        ></iframe>
+
+        <figcaption>
+          My laptop and I are the live orchestra for{' '}
+          <a href="https://instagram.com/ussintrigue">
+            <cite>Star Trek: The Next Improvisation</cite>
+          </a>
+          , seen here at{' '}
+          <a href="https://www.convergence-con.org/about/archive/2026-convention/">
+            Convergence 2026.
+          </a>
+        </figcaption>
+      </figure>
+
+      <figure>
+        <iframe
+          width="560"
+          height="315"
+          src="https://www.youtube.com/embed/yk4ugVJqqkQ?si=wdvOL8kvZgM7HPIy&amp;start=2280"
+          title="Bye Bye Kash at Film Score Fest 2025 on YouTube"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+        ></iframe>
+
+        <figcaption>
+          I composed the score for Randy Xiong's short film "Bye Bye Kash,"
+          performed by the{' '}
+          <a href="https://filmscorefest.org/">Film Score Fest</a> orchestra in
+          2025.
+        </figcaption>
+      </figure>
+
+      <figure>
+        <iframe
+          title="Lost Weekend by Zonky Flay on Bandcamp"
+          style="border: 0; width: 100%; height: 120px;"
+          src="https://bandcamp.com/EmbeddedPlayer/album=1609836033/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+          seamless
+        ><a href="https://zonkyflay.bandcamp.com/album/lost-weekend">Lost Weekend by Zonky Flay</a></iframe>
+        <figcaption>
+          I've recorded and performed background music under the name Zonky
+          Flay. This was a piano album, of a sort. There's{' '}
+          <a href="https://zonkyflay.bandcamp.com/">more on Bandcamp.</a>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section>
+      <h3>theme music</h3>
+      <p>
+        Alone and with members of Facebook's Theme Music group, I recorded a
+        couple hundred cover songs and a handful of originals.{' '}
+        <a href="https://www.youtube.com/@ErikOstrom">
+          Most of them are on YouTube.
+        </a>
+      </p>
+
+      <figure>
+        <iframe
+          width="560"
+          height="315"
+          src="https://www.youtube.com/embed/6gfHzGCw1yw?si=D-EHhLrS_NMVzmQn"
+          title="Dream Operator by And Sometimes Klingensmith on YouTube"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+        ></iframe>
+        <figcaption>
+          "Dream Operator" by Talking Heads, with{' '}
+          <a href="https://www.youtube.com/@NonalignedVideos">John Fremer</a>{' '}
+          and <a href="https://deathat.bandcamp.com/">Kai Stewart</a>.
+        </figcaption>
+      </figure>
+      <figure>
+        <iframe
+          width="560"
+          height="315"
+          src="https://www.youtube.com/embed/33mBhkucxy4?si=wl3pRAf637tSvFO5"
+          title="God Only Knows by Erik Ostrom on YouTube"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+        ></iframe>
+        <figcaption>
+          "God Only Knows" by Joe Henry, just me on my lonesome.
+        </figcaption>
+      </figure>
+      <figure>
+        <iframe
+          width="560"
+          height="315"
+          src="https://www.youtube.com/embed/D-pLUkZMl1w?si=w2i6i3Hg0Xul72t3"
+          title="Shine by Erik Ostrom on YouTube"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+        ></iframe>
+        <figcaption>
+          I wrote this one. Then{' '}
+          <a href="https://brandiediss.com/">Brandi Ediss</a> enhanced it.
+        </figcaption>
+      </figure>
+      <figure>
+        <iframe
+          width="560"
+          height="315"
+          src="https://www.youtube.com/embed/imFnNwVVZIs?si=3iBMY8FSRb5J5ve2"
+          title="Everything In Its Right Place by Erik Ostrom on YouTube"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+        ></iframe>
+        <figcaption>
+          Radiohead's Christmas classic, with a bunch of improv friends.
+        </figcaption>
+      </figure>
+    </section>
+  </section>
+</ArtsGrid>
+
+<style>
+  section {
+    margin-block-start: 1em;
+  }
+
+  figure + figure {
+    margin-block-start: 1em;
+  }
+</style>

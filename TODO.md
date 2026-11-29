@@ -1,6 +1,7 @@
 # TODO
 
-- [ ] Add arts/works page
+- [x] Add arts/works page
+  - Bye Bye Kash, Two's Company, Ancestors, Zonky Flay (scores), Tin Cat, solo, Theme Music
 - [ ] Update code/works page
 - [ ] Consider rethinking shows page for symmetry
 - [ ] set up prettier
@@ -31,7 +32,7 @@
   - [ ] Twitter widget cache lifetime
 - a11y
   - 2026-11-24: Lighthouse 88 (compare with before color audit)
-  - [ ] works non-link
+  - [x] works non-link
   - [x] no main landmark on home page (or elsewhere)
 - [ ] security audit
   - yarn npm audit --all --recursive
