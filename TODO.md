@@ -3,7 +3,7 @@
 - [x] Add arts/works page
   - Bye Bye Kash, Two's Company, Ancestors, Zonky Flay (scores), Tin Cat, solo, Theme Music
 - [ ] Update code/works page
-- [ ] Consider rethinking shows page for symmetry
+- [x] Consider rethinking shows page for symmetry
 - [ ] set up prettier, Stylelint, et al.
 - [ ] set up automatic rebuilds to move stale shows to "gone down"
   - GitHub Actions, Netlify Scheduled Functions, and Cloudflare Cron Triggers all do daily
