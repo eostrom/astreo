@@ -17,10 +17,10 @@ const {comingUp} = await getShowGroups()
       Minnesota, unless otherwise noted).
     </p>
 
-    <ShowsList shows={comingUp} />
+    <ShowsList shows={comingUp.slice(0, 3)} />
+
     <p>
-      For a partial archive of past performances, check out the{' '}
-      <a href="/arts/shows">shows page.</a>
+      More shows (past and future) on the <a href="/arts/shows">shows page.</a>
     </p>
   </section>
 
