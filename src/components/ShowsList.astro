@@ -11,29 +11,187 @@ const {shows, emptyMessage} = Astro.props
 ---
 
 {shows.length > 0 || !emptyMessage ? (
-  <table class="show-table">
-    <thead>
-      <tr>
-        <th scope="col">
-          <span class="column-heading">when</span>
-        </th>
-        <th scope="col">
-          <span class="column-heading">where</span>
-        </th>
-        <th scope="col">
-          <span class="column-heading">what</span>
-        </th>
-      </tr>
-    </thead>
-    <tbody>
-      <ShowRows shows={shows} />
-    </tbody>
-  </table>
+  <div class="show-table-frame">
+    <div class="show-table-wrapper">
+      <table class="show-table">
+        <thead>
+          <tr>
+            <th scope="col">
+              <span class="column-heading">when</span>
+            </th>
+            <th scope="col">
+              <span class="column-heading">where</span>
+            </th>
+            <th scope="col">
+              <span class="column-heading">what</span>
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          <ShowRows shows={shows} />
+        </tbody>
+      </table>
+    </div>
+    <span class="show-table-hint" aria-hidden="true">
+      <svg class="scroll-arrow" viewBox="0 0 16 16" aria-hidden="true">
+        <path
+          d="M2 8h11m-4-4 4 4-4 4"
+          fill="none"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.5"
+        />
+      </svg>
+    </span>
+    <span class="show-table-scroll-hint">
+      scroll
+      <svg class="scroll-arrow" viewBox="0 0 16 16" aria-hidden="true">
+        <path
+          d="M2 8h11m-4-4 4 4-4 4"
+          fill="none"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.5"
+        />
+      </svg>
+    </span>
+  </div>
 ) : (
   <p>{emptyMessage}</p>
 )}
 
+<script>
+  document.querySelectorAll<HTMLDivElement>('.show-table-wrapper').forEach((wrapper) => {
+    const updateScroll = () => {
+      wrapper.toggleAttribute('data-scrolled', wrapper.scrollLeft > 0)
+    }
+
+    const updateOverflow = () => {
+      const hasOverflow = wrapper.scrollWidth > wrapper.clientWidth
+      wrapper.toggleAttribute('data-overflow', hasOverflow)
+
+      if (hasOverflow) {
+        wrapper.tabIndex = 0
+        wrapper.setAttribute('role', 'region')
+        wrapper.setAttribute('aria-label', 'Shows table. Scroll horizontally to see all columns.')
+      } else {
+        wrapper.removeAttribute('tabindex')
+        wrapper.removeAttribute('role')
+        wrapper.removeAttribute('aria-label')
+      }
+
+      updateScroll()
+    }
+
+    updateOverflow()
+    wrapper.addEventListener('scroll', updateScroll, {passive: true})
+
+    const observer = new ResizeObserver(updateOverflow)
+    observer.observe(wrapper)
+
+    const table = wrapper.querySelector('table')
+    if (table) observer.observe(table)
+  })
+</script>
+
 <style>
+  .show-table-frame {
+    position: relative;
+  }
+
+  /* Keep the table's intrinsic width in its own scroll area, not on the page. */
+  .show-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+  }
+
+  /* Fade the clipped edge as an overflow cue; show a leading fade after scrolling. */
+  .show-table-wrapper[data-overflow] {
+    -webkit-mask-image: linear-gradient(
+      to right,
+      #000 calc(100% - 1.5em),
+      transparent
+    );
+    mask-image: linear-gradient(
+      to right,
+      #000 calc(100% - 1.5em),
+      transparent
+    );
+  }
+
+  .show-table-wrapper[data-overflow][data-scrolled] {
+    -webkit-mask-image: linear-gradient(
+      to right,
+      transparent,
+      #000 1.5em,
+      #000 calc(100% - 1.5em),
+      transparent
+    );
+    mask-image: linear-gradient(
+      to right,
+      transparent,
+      #000 1.5em,
+      #000 calc(100% - 1.5em),
+      transparent
+    );
+  }
+
+  .show-table-hint {
+    display: none;
+    position: absolute;
+    inset-inline-end: -1.2rem;
+    /* Match the header's cell padding and line-box leading without covering its text. */
+    inset-block-start: calc(0.5em + (var(--lh-1) - var(--fs-1)) / 2);
+    width: 1.2rem;
+    font-family: var(--display-font-family);
+    font-style: var(--display-font-style);
+    font-size: var(--fs-1);
+    line-height: var(--lh-1);
+    text-align: center;
+    color: var(--soft-pink);
+    pointer-events: none;
+  }
+
+  .show-table-hint .scroll-arrow {
+    /* Optically align the SVG with the lowercase table headings. */
+    transform: translateY(2px);
+  }
+
+  .show-table-scroll-hint {
+    display: none;
+    position: relative;
+    padding-block-start: 0.25em;
+    font-size: var(--fs-0);
+    line-height: 1;
+    text-align: end;
+    color: var(--soft-pink);
+  }
+
+  .scroll-arrow {
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    vertical-align: middle;
+  }
+
+  .show-table-scroll-hint .scroll-arrow {
+    position: absolute;
+    inset-inline-end: -1.2rem;
+    width: 1.2rem;
+    /* Align the SVG visually with the “scroll” label. */
+    transform: translateY(1px);
+  }
+
+  .show-table-wrapper[data-overflow] + .show-table-hint {
+    display: block;
+  }
+
+  .show-table-wrapper[data-overflow] ~ .show-table-scroll-hint {
+    display: block;
+  }
+
   .show-table {
     width: 100%;
 
@@ -87,5 +245,13 @@ const {shows, emptyMessage} = Astro.props
     font-size: var(--fs-1);
     line-height: var(--lh-1);
     padding-block: calc((var(--lh-1) - var(--fs-1)) / 2);
+  }
+
+  @media (max-width: 25rem) {
+    /* Reclaim a little horizontal room so more of the next column can peek in. */
+    .show-table :global(td),
+    .show-table :global(th) {
+      padding-inline: 0.5em;
+    }
   }
 </style>
