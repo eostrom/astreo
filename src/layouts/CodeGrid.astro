@@ -10,7 +10,7 @@ type Props = BaseLayoutProps & {
 const {displayOnly, title, description} = Astro.props
 ---
 
-<BaseLayout title={title} description={description}>
+<BaseLayout title={title} description={description} side="code">
   <slot name="head" slot="head" />
   <div class="braingrid code">
     <a class="brand" href="/">
@@ -22,7 +22,7 @@ const {displayOnly, title, description} = Astro.props
     <a class="side this-side display code" href="/code/words/">
       <div class="side-label">code</div>
     </a>
-    <main class={`main code ${displayOnly ? 'display-only' : ''}`}>
+    <main id="main-content" tabindex="-1" class={`main code ${displayOnly ? 'display-only' : ''}`}>
       <slot />
     </main>
     <a class="side other-side display arts" href="/arts/words/">

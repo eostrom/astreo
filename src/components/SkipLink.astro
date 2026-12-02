@@ -1,0 +1,61 @@
+---
+type Props = {
+  side: 'arts' | 'code'
+}
+
+const {side} = Astro.props
+---
+
+<a class="skip-link" data-side={side} href="#main-content">
+  Skip to content
+</a>
+
+<script>
+  /*
+    Fragment navigation does not consistently move focus to its
+    target. Focusing the main explicitly lets keyboard users continue
+    from the content after activating the skip link.
+   */
+  document.querySelector('.skip-link')?.addEventListener('click', (event) => {
+    if (
+      event instanceof MouseEvent &&
+      (event.button !== 0 ||
+        event.metaKey ||
+        event.ctrlKey ||
+        event.shiftKey ||
+        event.altKey)
+    )
+      return
+
+    document.getElementById('main-content')?.focus()
+  })
+</script>
+
+<style>
+  a.skip-link {
+    position: fixed;
+    inset-block-start: 0;
+    inset-inline-start: 0;
+    z-index: 3;
+    padding: var(--space-2) var(--space-3);
+    background: var(--body-background);
+    border: 1px solid var(--link-color);
+    color: var(--link-color);
+    font-size: var(--fs-1);
+    line-height: var(--lh-0);
+    transform: translateY(-100%);
+
+    &:focus-visible {
+      transform: translateY(0);
+      text-decoration: underline;
+    }
+  }
+
+  a.skip-link[data-side='arts'] {
+    font-family: var(--arts-display-font-family);
+  }
+
+  a.skip-link[data-side='code'] {
+    font-family: var(--code-display-font-family);
+  }
+</style>
