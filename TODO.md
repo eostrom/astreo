@@ -37,7 +37,17 @@
   - [x] works non-link
   - [x] no main landmark on home page (or elsewhere)
   - [x] links only distinguished by color: shows page, words page, probably more
-  - [ ] ask `better-accessibility`
+  - [x] ask `better-accessibility`
+  - [ ] Add a first-focusable “Skip to content” link and a matching id on each page’s <main>.
+  - [ ] side label: Add a parent :focus-visible rule that also clears the label blur.
+  - [ ] home page navs: Give them distinct accessible names, such as “Code navigation” and “Arts navigation.”
+  - [ ] subject blur/typography transitions to `prefers-reduced-motion`
+  - [ ] ask `better-accessibility` to check rendered pages on a running site
+    - keyboard-only navigation and focus
+    - accessible names/roles/states in the accessibility tree
+    - responsive reflow and zoom
+    - reduced-motion behavior
+    - automated accessibility audit
   - [ ] actually test (e.g., `arts/works` needs help)
 - [ ] security audit
   - yarn npm audit --all --recursive
