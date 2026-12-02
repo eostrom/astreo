@@ -418,6 +418,10 @@ a.side {
     filter: blur(0);
     color: var(--display-color);
   }
+
+  &:focus-visible .side-label {
+    filter: blur(0);
+  }
 }
 
 .main {
