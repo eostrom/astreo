@@ -38,7 +38,7 @@
   - [x] no main landmark on home page (or elsewhere)
   - [x] links only distinguished by color: shows page, words page, probably more
   - [x] ask `better-accessibility`
-  - [ ] Add a first-focusable “Skip to content” link and a matching id on each page’s <main>.
+  - [x] Add a first-focusable “Skip to content” link and a matching id on each page’s <main>.
   - [ ] side label: Add a parent :focus-visible rule that also clears the label blur.
   - [ ] home page navs: Give them distinct accessible names, such as “Code navigation” and “Arts navigation.”
   - [ ] subject blur/typography transitions to `prefers-reduced-motion`
