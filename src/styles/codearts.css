@@ -336,8 +336,13 @@ a.tk {
   position: relative;
 }
 
-a.side {
-  color: var(--display-color);
+/* The label uses the side's own color instead of the default link color. */
+a.side-label {
+  color: inherit;
+
+  &:hover {
+    text-decoration: none;
+  }
 }
 
 .side-label {
@@ -346,6 +351,9 @@ a.side {
   top: 4rem;
   /* keep the label resting on top of the main content panel */
   z-index: var(--side-label-z-index);
+  /* the focusable box is only the label, so keep some breathing room
+     when the browser scrolls it into view */
+  scroll-margin: 4rem;
 }
 
 .other-side .side-label {
@@ -377,11 +385,9 @@ a.side {
   grid-area: othersidebar;
   color: var(--far-display-color);
   overflow: hidden;
-  /* soft inner edge, faded out over the first --edge-fade-width from
-     the boundary with .main/.footer; sharpens to a crisp edge (fade
-     width of 0) on hover/focus. --edge-fade-width is animated rather
-     than mask-image directly, since browsers can't interpolate between
-     two different gradients. */
+  /* The soft inner edge sharpens on panel hover or label focus;
+     --edge-fade-width is animated because browsers can't interpolate
+     directly between different mask gradients. */
   --edge-fade-width: var(--space-1);
   mask-image: linear-gradient(
     to right,
@@ -407,8 +413,10 @@ a.side {
       color 250ms linear;
   }
 
+  /* Panel hover gives a hint; label hover or focus fully reveals it.
+     :focus also covers VoiceOver focus, which may not be :focus-visible. */
   &:hover,
-  &:focus {
+  &:has(.side-label:focus) {
     --edge-fade-width: 0px;
     color: var(--near-display-color);
   }
@@ -417,10 +425,6 @@ a.side {
   & .side-label:focus {
     filter: blur(0);
     color: var(--display-color);
-  }
-
-  &:focus-visible .side-label {
-    filter: blur(0);
   }
 }
 

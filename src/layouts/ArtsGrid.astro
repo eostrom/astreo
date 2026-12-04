@@ -19,15 +19,15 @@ const {displayOnly, title, description} = Astro.props
       </div>
     </a>
     <ArtsContents class="contents-header display" />
-    <a class="side this-side display arts" href="/arts/words/">
-      <div class="side-label">arts</div>
-    </a>
+    <div class="side this-side display arts">
+      <a class="side-label" href="/arts/words/">arts</a>
+    </div>
     <main id="main-content" tabindex="-1" class={`main arts ${displayOnly ? 'display-only' : ''}`}>
       <slot />
     </main>
-    <a class="side other-side display code" href="/code/words/">
-      <div class="side-label">code</div>
-    </a>
+    <div class="side other-side display code">
+      <a class="side-label" href="/code/words/">code</a>
+    </div>
     <div class="footer">© 2019, 2024, 2026 Erik Ostrom</div>
   </div>
 </BaseLayout>
