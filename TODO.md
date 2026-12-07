@@ -41,7 +41,7 @@
   - [x] Add a first-focusable “Skip to content” link and a matching id on each page’s <main>.
   - [x] side label: Add a parent :focus-visible rule that also clears the label blur.
   - [x] on Safari VoiceOver navigating to side link from bottom of page doesn't scroll up to the verbal part
-  - [ ] fix focus outlines on side links
+  - [x] fix focus outlines on side links
     - "this side" has outline but it's mostly obscured (and maybe it shouldn't be able to receive focus?)
     - "other side" has no outline, or it's fully obscured
     - code link also changes text color; arts doesn't seem to

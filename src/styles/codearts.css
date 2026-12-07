@@ -87,7 +87,7 @@
   --near-soft-pink: oklch(var(--soft-l) 0.126 var(--near-pink-hue));
   --far-soft-pink: oklch(var(--soft-l) 0.102 var(--midway-hue));
   --near-dark-blue: oklch(var(--dark-blue-l) 0.206 var(--near-blue-hue));
-  --far-dark-blue: oklch(var(--dark-blue-l) 0.186 var(--midway-hue));
+  --far-dark-blue: oklch(var(--dark-blue-l) 0.04 var(--midway-hue));
 
   /*
     Halfway between each side's display and content panels, so footers
@@ -246,6 +246,16 @@ a {
   }
 }
 
+/*
+  The browser's default `auto` ring is a blue-and-white two-tone that
+  nearly disappears against the bright panels, so use the link color
+  instead: it's the split-complement of both panel hues.
+ */
+a:focus-visible {
+  outline: 2px solid var(--link-color);
+  outline-offset: 2px;
+}
+
 .main:not(.display-only) a {
   text-decoration: underline;
   text-underline-offset: 0.15em;
@@ -358,6 +368,17 @@ a.side-label {
 
 .other-side .side-label {
   top: 8.5rem;
+}
+
+/*
+  The side label rests against the panel edge, and the other side clips
+  overflow, so draw its ring inside the box where it stays visible. It
+  uses :focus rather than :focus-visible because the label's reveal is
+  driven by :focus, which also covers VoiceOver focus.
+ */
+.side-label:focus {
+  outline: 2px solid var(--link-color);
+  outline-offset: -2px;
 }
 
 /*
