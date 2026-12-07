@@ -1,8 +1,8 @@
 ---
-const {class: className} = Astro.props
+const {class: className, ['aria-label']: ariaLabel} = Astro.props
 ---
 
-<nav class={className}>
+<nav class={className} aria-label={ariaLabel}>
   <ul class="contents">
     <li>
       <a class="nav-works" href="/code/works/">works</a>

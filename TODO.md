@@ -45,7 +45,7 @@
     - "this side" has outline but it's mostly obscured (and maybe it shouldn't be able to receive focus?)
     - "other side" has no outline, or it's fully obscured
     - code link also changes text color; arts doesn't seem to
-  - [ ] home page navs: Give them distinct accessible names, such as “Code navigation” and “Arts navigation.”
+  - [x] home page navs: Give them distinct accessible names, such as “Code navigation” and “Arts navigation.”
   - [ ] subject blur/typography transitions to `prefers-reduced-motion`
   - [ ] match logical and visual order
     - [ ] header nav links
