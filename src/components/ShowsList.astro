@@ -63,37 +63,42 @@ const {shows, emptyMessage} = Astro.props
 )}
 
 <script>
-  document.querySelectorAll<HTMLDivElement>('.show-table-wrapper').forEach((wrapper) => {
-    const updateScroll = () => {
-      wrapper.toggleAttribute('data-scrolled', wrapper.scrollLeft > 0)
-    }
-
-    const updateOverflow = () => {
-      const hasOverflow = wrapper.scrollWidth > wrapper.clientWidth
-      wrapper.toggleAttribute('data-overflow', hasOverflow)
-
-      if (hasOverflow) {
-        wrapper.tabIndex = 0
-        wrapper.setAttribute('role', 'region')
-        wrapper.setAttribute('aria-label', 'Shows table. Scroll horizontally to see all columns.')
-      } else {
-        wrapper.removeAttribute('tabindex')
-        wrapper.removeAttribute('role')
-        wrapper.removeAttribute('aria-label')
+  document
+    .querySelectorAll<HTMLDivElement>('.show-table-wrapper')
+    .forEach((wrapper) => {
+      const updateScroll = () => {
+        wrapper.toggleAttribute('data-scrolled', wrapper.scrollLeft > 0)
       }
 
-      updateScroll()
-    }
+      const updateOverflow = () => {
+        const hasOverflow = wrapper.scrollWidth > wrapper.clientWidth
+        wrapper.toggleAttribute('data-overflow', hasOverflow)
 
-    updateOverflow()
-    wrapper.addEventListener('scroll', updateScroll, {passive: true})
+        if (hasOverflow) {
+          wrapper.tabIndex = 0
+          wrapper.setAttribute('role', 'region')
+          wrapper.setAttribute(
+            'aria-label',
+            'Shows table. Scroll horizontally to see all columns.',
+          )
+        } else {
+          wrapper.removeAttribute('tabindex')
+          wrapper.removeAttribute('role')
+          wrapper.removeAttribute('aria-label')
+        }
 
-    const observer = new ResizeObserver(updateOverflow)
-    observer.observe(wrapper)
+        updateScroll()
+      }
 
-    const table = wrapper.querySelector('table')
-    if (table) observer.observe(table)
-  })
+      updateOverflow()
+      wrapper.addEventListener('scroll', updateScroll, {passive: true})
+
+      const observer = new ResizeObserver(updateOverflow)
+      observer.observe(wrapper)
+
+      const table = wrapper.querySelector('table')
+      if (table) observer.observe(table)
+    })
 </script>
 
 <style>
@@ -114,11 +119,7 @@ const {shows, emptyMessage} = Astro.props
       #000 calc(100% - 1.5em),
       transparent
     );
-    mask-image: linear-gradient(
-      to right,
-      #000 calc(100% - 1.5em),
-      transparent
-    );
+    mask-image: linear-gradient(to right, #000 calc(100% - 1.5em), transparent);
   }
 
   .show-table-wrapper[data-overflow][data-scrolled] {

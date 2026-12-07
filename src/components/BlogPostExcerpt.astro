@@ -29,10 +29,7 @@ const shortDate = shortDateFormat.format(date)
 
 <article>
   <h2>
-    <time datetime={date.toISOString()}>
-      {shortDate}
-    </time>
-    {' '}
+    <time datetime={date.toISOString()}>{shortDate}</time>{' '}
     <a href={path}>{title}</a>
   </h2>
 </article>

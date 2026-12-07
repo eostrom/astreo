@@ -15,18 +15,27 @@ const {displayOnly, title, description} = Astro.props
   <div class="braingrid arts">
     <a class="brand" href="/">
       <div class="monogram">
-        <span class="display arts">E</span><span class="display code">O</span>
+        <span class="display arts">E</span>
+        <span class="display code">O</span>
       </div>
     </a>
     <ArtsContents class="contents-header display" />
     <div class="side this-side display arts">
-      <a class="side-label" href="/arts/words/">arts</a>
+      <a class="side-label" href="/arts/words/">
+        arts
+      </a>
     </div>
-    <main id="main-content" tabindex="-1" class={`main arts ${displayOnly ? 'display-only' : ''}`}>
+    <main
+      id="main-content"
+      tabindex="-1"
+      class={`main arts ${displayOnly ? 'display-only' : ''}`}
+    >
       <slot />
     </main>
     <div class="side other-side display code">
-      <a class="side-label" href="/code/words/">code</a>
+      <a class="side-label" href="/code/words/">
+        code
+      </a>
     </div>
     <div class="footer">© 2019, 2024, 2026 Erik Ostrom</div>
   </div>

@@ -17,5 +17,7 @@ const allCodePosts = (
 <CodeGrid title="code[words]" displayOnly={true}>
   <h1>words</h1>
 
-  {allCodePosts.map((post) => <BlogPostExcerpt post={post} />)}
+  {allCodePosts.map((post) => (
+    <BlogPostExcerpt post={post} />
+  ))}
 </CodeGrid>

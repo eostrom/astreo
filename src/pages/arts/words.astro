@@ -17,5 +17,7 @@ const allArtsPosts = (
 <ArtsGrid title="arts[words]" displayOnly={true}>
   <h1>words</h1>
 
-  {allArtsPosts.map((post) => <BlogPostExcerpt post={post} />)}
+  {allArtsPosts.map((post) => (
+    <BlogPostExcerpt post={post} />
+  ))}
 </ArtsGrid>

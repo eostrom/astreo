@@ -14,7 +14,9 @@ const {Content} = await render(show)
 
 <tr>
   <td set:html={show.data.when} />
-  <td><a href={show.data.whereUrl} set:html={show.data.where} /></td>
+  <td>
+    <a href={show.data.whereUrl} set:html={show.data.where} />
+  </td>
   <td class="show-what">
     <Content />
   </td>

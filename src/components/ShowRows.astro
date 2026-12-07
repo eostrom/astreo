@@ -12,26 +12,24 @@ const {shows} = Astro.props
 let year = new Date().getFullYear()
 ---
 
-{
-  shows.map((show) => {
-    const showYear = show.data.lastDate.getFullYear()
-    const yearHeading =
-      showYear === year ? (
-        ''
-      ) : (
-        <tr>
-          <th colspan="3" class="year">
-            <h4>[{showYear}]</h4>
-          </th>
-        </tr>
-      )
-    year = showYear
-
-    return (
-      <Fragment>
-        {yearHeading}
-        <ShowRow show={show} />
-      </Fragment>
+{shows.map((show) => {
+  const showYear = show.data.lastDate.getFullYear()
+  const yearHeading =
+    showYear === year ? (
+      ''
+    ) : (
+      <tr>
+        <th colspan="3" class="year">
+          <h4>[{showYear}]</h4>
+        </th>
+      </tr>
     )
-  })
-}
+  year = showYear
+
+  return (
+    <Fragment>
+      {yearHeading}
+      <ShowRow show={show} />
+    </Fragment>
+  )
+})}
