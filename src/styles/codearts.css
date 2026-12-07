@@ -35,8 +35,8 @@
   --blue-hue: 264;
   --pink-hue: 328;
   --midway-hue: calc((var(--blue-hue) + var(--pink-hue)) / 2);
-  --near-blue-hue: calc((var(--blue-hue) + var(--midway-hue)) / 2);
-  --near-pink-hue: calc((var(--pink-hue) + var(--midway-hue)) / 2);
+  --mid-blue-hue: calc((var(--blue-hue) + var(--midway-hue)) / 2);
+  --mid-pink-hue: calc((var(--pink-hue) + var(--midway-hue)) / 2);
 
   /* split-complementary color scheme */
   --link-hue: calc(var(--midway-hue) - 180);
@@ -81,13 +81,13 @@
   --deep-pink: oklch(var(--deep-l) 0.106 var(--pink-hue));
 
   /*
-    Steps from the text color on each bright panel toward the midway
-    hue, at that text's lightness so they stay readable on the panel.
+    Intermediate hues between each panel's text color and the shared
+    midway hue, at the same lightness so they stay readable on the panel.
    */
-  --near-soft-pink: oklch(var(--soft-l) 0.126 var(--near-pink-hue));
-  --far-soft-pink: oklch(var(--soft-l) 0.102 var(--midway-hue));
-  --near-dark-blue: oklch(var(--dark-blue-l) 0.206 var(--near-blue-hue));
-  --far-dark-blue: oklch(var(--dark-blue-l) 0.04 var(--midway-hue));
+  --soft-mid-pink: oklch(var(--soft-l) 0.126 var(--mid-pink-hue));
+  --soft-midway: oklch(var(--soft-l) 0.102 var(--midway-hue));
+  --dark-mid-blue: oklch(var(--dark-blue-l) 0.206 var(--mid-blue-hue));
+  --dark-midway: oklch(var(--dark-blue-l) 0.04 var(--midway-hue));
 
   /*
     Halfway between each side's display and content panels, so footers
@@ -840,8 +840,8 @@ html[data-nav-direction='to-home'] ::view-transition-new(nav-container) {
   --panel-display-color: var(--soft-pink);
   --content-background-color: var(--deep-blue);
   --content-display-color: var(--soft-pink);
-  --near-display-color: var(--near-soft-pink);
-  --far-display-color: var(--far-soft-pink);
+  --near-display-color: var(--soft-mid-pink);
+  --far-display-color: var(--soft-midway);
   --footer-background-color: var(--medium-blue);
   --footer-text-color: var(--pastel-pink);
   --footnote-color: var(--muted-pink);
@@ -858,8 +858,8 @@ html[data-nav-direction='to-home'] ::view-transition-new(nav-container) {
   --panel-display-color: var(--dark-blue);
   --content-background-color: var(--deep-pink);
   --content-display-color: var(--soft-blue);
-  --near-display-color: var(--near-dark-blue);
-  --far-display-color: var(--far-dark-blue);
+  --near-display-color: var(--dark-mid-blue);
+  --far-display-color: var(--dark-midway);
   --footer-background-color: var(--medium-pink);
   --footer-text-color: var(--pastel-blue);
   --footnote-color: var(--muted-blue);
