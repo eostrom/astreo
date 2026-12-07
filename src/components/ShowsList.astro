@@ -68,6 +68,8 @@ const {shows, emptyMessage} = Astro.props
     .forEach((wrapper) => {
       const updateScroll = () => {
         wrapper.toggleAttribute('data-scrolled', wrapper.scrollLeft > 0)
+        const maxScroll = wrapper.scrollWidth - wrapper.clientWidth
+        wrapper.toggleAttribute('data-at-end', wrapper.scrollLeft >= maxScroll - 1)
       }
 
       const updateOverflow = () => {
@@ -122,7 +124,7 @@ const {shows, emptyMessage} = Astro.props
     mask-image: linear-gradient(to right, #000 calc(100% - 1.5em), transparent);
   }
 
-  .show-table-wrapper[data-overflow][data-scrolled] {
+  .show-table-wrapper[data-overflow][data-scrolled]:not([data-at-end]) {
     -webkit-mask-image: linear-gradient(
       to right,
       transparent,
@@ -137,6 +139,16 @@ const {shows, emptyMessage} = Astro.props
       #000 calc(100% - 1.5em),
       transparent
     );
+  }
+
+  .show-table-wrapper[data-overflow][data-at-end] {
+    -webkit-mask-image: linear-gradient(
+      to right,
+      transparent,
+      #000 1.5em,
+      #000 100%
+    );
+    mask-image: linear-gradient(to right, transparent, #000 1.5em, #000 100%);
   }
 
   .show-table-hint {
