@@ -6,4 +6,4 @@ firstDate: 2026-12-13
 lastDate: 2026-12-13
 ---
 
-New Group! Holly & Friends debut at [Improv A Go Go](https://improvagogo.com/).
+New group! Holly & Friends debut at [Improv A Go Go](https://improvagogo.com/).
