@@ -406,18 +406,21 @@ a.side-label {
   grid-area: othersidebar;
   color: var(--far-display-color);
   overflow: hidden;
-  /* The soft inner edge sharpens on panel hover or label focus;
-     --edge-fade-width is animated because browsers can't interpolate
-     directly between different mask gradients. */
-  --edge-fade-width: var(--space-1);
-  mask-image: linear-gradient(
-    to right,
-    transparent,
-    black var(--edge-fade-width)
-  );
-  transition:
-    color 250ms linear,
-    --edge-fade-width 250ms linear;
+
+  @media (prefers-reduced-motion: no-preference) {
+    /* The soft inner edge sharpens on panel hover or label focus;
+       --edge-fade-width is animated because browsers can't interpolate
+       directly between different mask gradients. */
+    --edge-fade-width: var(--space-1);
+    mask-image: linear-gradient(
+      to right,
+      transparent,
+      black var(--edge-fade-width)
+    );
+    transition:
+      color 250ms linear,
+      --edge-fade-width 250ms linear;
+  }
 
   .arts & {
     mask-image: linear-gradient(
@@ -427,11 +430,13 @@ a.side-label {
     );
   }
 
-  & .side-label {
-    filter: blur(3px);
-    transition:
-      filter 250ms linear,
-      color 250ms linear;
+  @media (prefers-reduced-motion: no-preference) {
+    & .side-label {
+      filter: blur(3px);
+      transition:
+        filter 250ms linear,
+        color 250ms linear;
+    }
   }
 
   /* Panel hover gives a hint; label hover or focus fully reveals it.
@@ -803,22 +808,25 @@ html[data-nav-direction='to-home'] ::view-transition-new(nav-container) {
   animation-timing-function: ease-in-out;
 }
 
-/*
-  The monogram is intentionally unnamed (see comment above), so it's
-  just part of the root snapshot's default crossfade, which otherwise
-  runs on the browser's short default duration -- far shorter than
-  the rest of the transition. Stretching just the duration here
-  (leaving animation-name alone) keeps the browser's own fade
-  animation intact while making it run in step with everything else,
-  instead of finishing early and looking like a pop.
- */
-::view-transition-old(root),
-::view-transition-new(root) {
-  animation-duration: var(--transition-duration-default);
+@media (prefers-reduced-motion: no-preference) {
+  /*
+    The monogram is intentionally unnamed (see comment above), so it's
+    just part of the root snapshot's default crossfade, which otherwise
+    runs on the browser's short default duration -- far shorter than
+    the rest of the transition. Stretching just the duration here
+    (leaving animation-name alone) keeps the browser's own fade
+    animation intact while making it run in step with everything else,
+    instead of finishing early and looking like a pop.
+   */
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation-duration: var(--transition-duration-default);
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
   ::view-transition-group(*),
+  ::view-transition-image-pair(*),
   ::view-transition-old(*),
   ::view-transition-new(*) {
     animation: none !important;
@@ -904,19 +912,21 @@ pre code {
   padding: 0;
 }
 
-h1,
-h2,
-h3,
-h4,
-h5,
-h6,
-.brand,
-.main.display,
-pre code {
-  transition:
-    font-size 250ms,
-    line-height 250ms,
-    height 250ms;
+@media (prefers-reduced-motion: no-preference) {
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  .brand,
+  .main.display,
+  pre code {
+    transition:
+      font-size 250ms,
+      line-height 250ms,
+      height 250ms;
+  }
 }
 
 .brand {
