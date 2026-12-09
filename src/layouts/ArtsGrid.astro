@@ -13,13 +13,13 @@ const {displayOnly, title, description} = Astro.props
 <BaseLayout title={title} description={description} side="arts">
   <slot name="head" slot="head" />
   <div class="braingrid arts">
+    <ArtsContents reversed class="contents-header display" />
     <a class="brand" href="/">
       <div class="monogram">
         <span class="display arts">E</span>
         <span class="display code">O</span>
       </div>
     </a>
-    <ArtsContents class="contents-header display" />
     <div class="side this-side display arts">
       <a class="side-label" href="/arts/words/">
         arts

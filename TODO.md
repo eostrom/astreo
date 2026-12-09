@@ -48,7 +48,7 @@
   - [x] home page navs: Give them distinct accessible names, such as “Code navigation” and “Arts navigation.”
   - [x] subject blur/typography transitions to `prefers-reduced-motion`
   - [ ] match logical and visual order
-    - [ ] header nav links
+    - [x] header nav links
     - [ ] code/arts side links
   - [ ] ask `better-accessibility` to check rendered pages on a running site
     - keyboard-only navigation and focus
@@ -57,6 +57,7 @@
     - reduced-motion behavior
     - automated accessibility audit
   - [ ] actually test (e.g., `arts/works` needs help)
+- [ ] fix `astro check` type errors
 - [ ] security audit
   - yarn npm audit --all --recursive
 - [ ] Link between corresponding code/arts pages (right now the sidebar

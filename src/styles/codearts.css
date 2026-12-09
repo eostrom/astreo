@@ -334,10 +334,6 @@ a.tk {
 
   .arts & {
     justify-content: flex-end;
-
-    & .contents {
-      flex-direction: row-reverse;
-    }
   }
 }
 
