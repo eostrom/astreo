@@ -3,7 +3,7 @@ import ArtsContents from '../components/ArtsContents.astro'
 import BaseLayout from './BaseLayout.astro'
 import type {Props as BaseLayoutProps} from './BaseLayout.astro'
 
-type Props = BaseLayoutProps & {
+type Props = Omit<BaseLayoutProps, 'side' | 'hideSkipLink'> & {
   displayOnly?: boolean
 }
 
