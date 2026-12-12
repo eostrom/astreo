@@ -47,9 +47,9 @@
     - code link also changes text color; arts doesn't seem to
   - [x] home page navs: Give them distinct accessible names, such as “Code navigation” and “Arts navigation.”
   - [x] subject blur/typography transitions to `prefers-reduced-motion`
-  - [ ] match logical and visual order
+  - [x] match logical and visual order
     - [x] header nav links
-    - [ ] code/arts side links
+    - [x] code/arts side links
   - [ ] ask `better-accessibility` to check rendered pages on a running site
     - keyboard-only navigation and focus
     - accessible names/roles/states in the accessibility tree
