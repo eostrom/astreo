@@ -57,7 +57,7 @@
     - reduced-motion behavior
     - automated accessibility audit
   - [ ] actually test (e.g., `arts/works` needs help)
-- [ ] fix `astro check` type errors
+- [x] fix `astro check` type errors
 - [ ] security audit
   - yarn npm audit --all --recursive
 - [ ] Link between corresponding code/arts pages (right now the sidebar
