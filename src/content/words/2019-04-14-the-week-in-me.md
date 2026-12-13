@@ -81,7 +81,7 @@ mistranslated English, so a few days later I went back and bought it.
 <p>
   <img
     src="/images/stockholm-bokslukaren-gorilla.jpg"
-    alt="A photo of Bokslukaren, the bookstore, with a life-sized stuffed gorilla sitting at the patio table outside."
+    alt="Bokslukaren, the bookstore, with a life-sized stuffed gorilla sitting at the patio table outside."
   />
 </p>
 

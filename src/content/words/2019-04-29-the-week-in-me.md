@@ -129,7 +129,7 @@ around.
 <p>
   <img
     src="/images/five-watt-lyndale.jpg"
-    alt="A photo of the newly opened Five Watt Coffee Lyndale, with Lee and Caleb working behind the counter."
+    alt="The newly opened Five Watt Coffee Lyndale, with Lee and Caleb working behind the counter."
   />
 </p>
 
