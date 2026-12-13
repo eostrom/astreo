@@ -18,7 +18,14 @@ const compat = new FlatCompat({
 
 export default defineConfig([
   globalIgnores(['**/dist', '.astro']),
-  ...astro.configs['flat/recommended'], {
+  ...astro.configs['flat/recommended'],
+  // Scope the a11y rules to Astro files; the preset's final config has no
+  // `files` entry and would otherwise run JSX-oriented rules on plain JS/TS.
+  ...astro.configs['flat/jsx-a11y-recommended'].map((config) => ({
+    ...config,
+    files: config.files ?? ['**/*.astro']
+  })),
+  {
     extends: compat.extends(
       'eslint:recommended',
       'plugin:@typescript-eslint/recommended',
