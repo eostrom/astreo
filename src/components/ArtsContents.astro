@@ -3,7 +3,6 @@ const {
   /** if true, list in reverse order. */
   reversed,
   class: className,
-  ['aria-label']: ariaLabel,
 } = Astro.props
 
 const LINKS = [
@@ -15,7 +14,7 @@ const LINKS = [
 const linksInOrder = reversed ? LINKS.toReversed() : LINKS
 ---
 
-<nav class={className} aria-label={ariaLabel}>
+<nav class={className} aria-label="arts">
   <ul class="contents">
     {linksInOrder.map(({label, path, class: navClass}) => (
       <li>
