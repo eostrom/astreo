@@ -97,7 +97,6 @@
   --medium-pink: color-mix(in oklab, var(--bright-pink), var(--deep-pink));
 
   --link-color: oklch(0.95 0.206 var(--link-hue));
-  --placeholder-link-color: oklch(var(--muted-l) 0.039 var(--link-hue));
   --text-color: oklch(1 0 0);
   --footer-text-color: var(--muted-gray); /* homepage, over the photo */
   --photo-overlay-color: oklch(0 0 0 / 0.8);
@@ -259,10 +258,6 @@ a:focus-visible {
 .main:not(.display-only) a {
   text-decoration: underline;
   text-underline-offset: 0.15em;
-}
-
-a.tk {
-  color: var(--placeholder-link-color);
 }
 
 .contents {
