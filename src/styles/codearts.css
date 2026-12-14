@@ -257,6 +257,7 @@ a:focus-visible {
 
 .main:not(.display-only) a {
   text-decoration: underline;
+  text-decoration-thickness: 1.5px;
   text-underline-offset: 0.15em;
 }
 
