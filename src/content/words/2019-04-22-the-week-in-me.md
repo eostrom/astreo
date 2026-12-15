@@ -16,9 +16,20 @@ to finish just one more thing first. Which I didn't. I hate that.
 
 ## code
 
-I've been thinking this week about [asking for help:][help]
+I've been thinking this week about asking for help, after these tweets:
 
-<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">This is so important. As a junior developer I was afraid to ask for help because I thought my employers would regret hiring me if they found out what I didn&#39;t know. Ironically what they should have regretted was the time I wasted not asking for help.</p>&mdash; Erik Ostrom (@erikostrom) <a href="https://twitter.com/erikostrom/status/1118299780315115520?ref_src=twsrc%5Etfw">April 16, 2019</a></blockquote>
+> "Asking for help doesn't make you a bad programmer. It teaches you how
+> to critically think about what you're making, form a good question to
+> ask, and save yourself time and frustration."
+>
+> — Luca Damasco (@Lucapodular), [on Twitter][luca-tweet]
+
+> "This is so important. As a junior developer I was afraid to ask for
+> help because I thought my employers would regret hiring me if they
+> found out what I didn't know. Ironically what they should have
+> regretted was the time I wasted not asking for help."
+>
+> — me (@erikostrom), [replying to Luca][erik-tweet]
 
 Over the years I've seen a lot of junior developers make the same mistake –
 and, to be honest, I'm still making it too. Of course, sometimes taking
@@ -87,7 +98,8 @@ transcend national boundaries.
 If that doesn't work for you, try this
 [moose migration livestream.][moose]
 
-[help]: https://twitter.com/erikostrom/status/1118299780315115520
+[luca-tweet]: https://x.com/Lucapodular/status/1118246025335119874
+[erik-tweet]: https://x.com/erikostrom/status/1118299780315115520
 [rubymine-post]: https://www.erikostrom.com/code/words/ruby-mine-2019-1
 [soueidan]: https://www.sarasoueidan.com
 [soueidan-talk]: https://youtu.be/TbOxPhcVzCc

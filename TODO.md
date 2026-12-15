@@ -23,7 +23,7 @@
       - grade E, worse than 61% globally. 0.35g/visit
     - CarbonThinking https://carbonthinking.org/r/erikostrom-com-7e9f13?render=1
       - rating C, cleaner than 78% "of those tested by this model." 0.46g, 0.009g cached
-  - [ ] drop Twitter JS
+  - [x] drop Twitter JS
   - [ ] shrink background image
   - [ ] green hosting (Cloudflare?)
     - https://dannymoons.nl/posts/exploring-cloudflare-as-a-vercel-alternative
@@ -31,7 +31,7 @@
   - 2026-11-24: Lighthouse 96
   - [ ] dependency tree – HTML to CSS to fonts
   - [ ] giant image
-  - [ ] Twitter widget cache lifetime
+  - [x] Twitter widget cache lifetime
 - a11y
   - 2026-11-24: Lighthouse 88 (compare with before color audit)
   - [x] works non-link
