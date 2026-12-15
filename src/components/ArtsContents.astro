@@ -6,9 +6,9 @@ const {
 } = Astro.props
 
 const LINKS = [
-  {label: 'works', path: '/arts/works', class: 'nav-works'},
-  {label: 'words', path: '/arts/words', class: 'nav-words'},
-  {label: 'links', path: '/arts/links', class: 'nav-links'},
+  {label: 'works', path: '/arts/works/', class: 'nav-works'},
+  {label: 'words', path: '/arts/words/', class: 'nav-words'},
+  {label: 'links', path: '/arts/links/', class: 'nav-links'},
 ] as const
 
 const linksInOrder = reversed ? LINKS.toReversed() : LINKS
