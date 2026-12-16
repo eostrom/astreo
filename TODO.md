@@ -32,6 +32,7 @@
   - [ ] dependency tree – HTML to CSS to fonts
   - [ ] giant image
   - [x] Twitter widget cache lifetime
+  - 2026-12-15: 100 on home pages despite image/tree issues
 - a11y
   - 2026-11-24: Lighthouse 88 (compare with before color audit)
   - [x] works non-link
@@ -50,7 +51,8 @@
   - [x] match logical and visual order
     - [x] header nav links
     - [x] code/arts side links
-  - [ ] ask `better-accessibility` to check rendered pages on a running site
+  - 2026-12-15: home and other pages 100
+  - [x] ask `better-accessibility` to check rendered pages on a running site
     - keyboard-only navigation and focus
     - accessible names/roles/states in the accessibility tree
     - responsive reflow and zoom
