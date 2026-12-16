@@ -31,6 +31,9 @@
   - 2026-11-24: Lighthouse 96
   - [ ] dependency tree – HTML to CSS to fonts
   - [ ] giant image
+  - [ ] other images
+    - [ ] `densities={[1, 2]}` for screenshots (specifically Toneblock)
+    - [ ] `format="avif"` for photos
   - [x] Twitter widget cache lifetime
   - 2026-12-15: 100 on home pages despite image/tree issues
 - a11y

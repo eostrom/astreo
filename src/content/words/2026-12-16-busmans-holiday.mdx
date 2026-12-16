@@ -3,8 +3,12 @@ title: "busman's holiday"
 description: I front-end-engineered my own web site
 date: 2026-12-16T11:59:51-0600
 tags:
+image: /images/offensively-garish.png
 section: code
 ---
+
+import {Image} from 'astro:assets'
+import offensivelyGarish from '../../assets/images/offensively-garish.png'
 
 "But Ben," I cried plaintively, "offensively garish is my _brand!_"
 
@@ -28,18 +32,29 @@ the least you can do.)
 So I set about improving accessibility for my web site, like I would any other
 client's. Here are some things I've done in the last month or so:
 
-- Improved [color contrast][]. Instead of bright on bright, it's more often dark on bright, or pale on bright, or light on dark.
-- Added the [_/arts/works_ page.](/arts/works) I'd always planned to have it, so in 2019 I included it in the site navigation, but since the link didn't work yet, I made it dim, and even less readable than the rest of the text. After a brief attempt to find a more readable color, I finally just built the page.
-- Added [underlines to links,][underlines] to make it easier to spot them in body text.
-- Added and clarified [landmarks][] and [skip links][], so users of assistive technology can move quickly to the area of interest.
+- Increased [color contrast][]. Instead of bright on bright, it's dark on bright, or pale on bright, or light on dark. (It's still pretty garish; some of us leopards can't change our fuchsia-and-electric-blue spots.)
+- Built the [_/arts/works_ page.](/arts/works) I'd always planned to have it, so in 2019 I included it in the site navigation, but since the link didn't work yet, I made it dim, and even less readable than the rest of the text. After a brief attempt to find a more readable color, I finally just added the page.
+- [Underlined links,][underlines] to make them easier to spot in body text.
 - Made [reading order match visual order][reading order]. If you can see (or are with someone who can) and you also use a screen reader, and elements aren't read in the order they appear, it can be confusing.
-- Made it more obvious [which element has the focus][focus], when navigating the page with a keyboard.
+- Added and clarified [landmarks][] and [skip links][], so users of assistive technology can move quickly to the area of interest.
+- Made it more obvious [which element has the focus,][focus] when navigating the page with a keyboard.
 - [Eliminated animation][reduced motion] for users who don't want to see things moving around so much (especially those with [vestibular disorders][]).
 - Made the [shows list](/arts/works) horizontally scrollable, so that it doesn't make the whole page wider than a small phone screen.
 
 I'm not finished! I have an [AI-drafted to-do list.][to-do] But somewhere in there I did hit the magic 100.
 
 I have to confess I miss the old worse version a little, the one that turned every color up to 11 and was (more) intentionally obscure. A web site isn't a painting, though. Better isn't bad!
+
+<figure>
+  <Image
+    src={offensivelyGarish}
+    width={570}
+    densities={[1, 2]}
+    format="avif"
+    alt="The arts/links page of this site, pinker, yellower, harder to read."
+  />
+  <figcaption>R.I.P. original color scheme.</figcaption>
+</figure>
 
 [climatebase-fellowship]: https://climatebase.org/fellowship
 [Ben Sutherland]: https://www.linkedin.com/in/bensuth/
