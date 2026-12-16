@@ -58,6 +58,7 @@
     - automated accessibility audit
   - [ ] actually test (e.g., `arts/works` needs help)
 - [x] fix `astro check` type errors
+- [x] meta description
 - [ ] security audit
   - yarn npm audit --all --recursive
 - [ ] Link between corresponding code/arts pages (right now the sidebar

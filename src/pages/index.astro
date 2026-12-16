@@ -2,9 +2,11 @@
 import BaseLayout from '../layouts/BaseLayout.astro'
 import ArtsContents from '../components/ArtsContents.astro'
 import CodeContents from '../components/CodeContents.astro'
+
+const description = 'Erik Ostrom: music, improv, front-end engineering'
 ---
 
-<BaseLayout title="code|arts" hideSkipLink={true}>
+<BaseLayout title="code|arts" description={description} hideSkipLink={true}>
   <div class="braingrid">
     <h1 class="brand">
       <span class="display arts">Erik&nbsp;</span>
@@ -83,6 +85,13 @@ import CodeContents from '../components/CodeContents.astro'
     & h2 {
       view-transition-name: arts-side-label;
     }
+  }
+
+  /* Make some space between tap targets. */
+  .home-content :global(.contents) {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
   }
 
   .footer {
