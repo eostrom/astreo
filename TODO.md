@@ -24,18 +24,24 @@
     - CarbonThinking https://carbonthinking.org/r/erikostrom-com-7e9f13?render=1
       - rating C, cleaner than 78% "of those tested by this model." 0.46g, 0.009g cached
   - [x] drop Twitter JS
+  - 2026-12-17: Ecograder 52 (62, 100, 0!), WCC E (0.33g, worse than 59%), CarbonThinking B (0.44g/0.009g, cleaner than 79%)
   - [ ] shrink background image
   - [ ] green hosting (Cloudflare?)
     - https://dannymoons.nl/posts/exploring-cloudflare-as-a-vercel-alternative
 - performance
   - 2026-11-24: Lighthouse 96
-  - [ ] dependency tree – HTML to CSS to fonts
+  - [x] dependency tree – HTML to CSS to fonts
   - [ ] giant image
   - [ ] other images
     - [ ] `densities={[1, 2]}` for screenshots (specifically Toneblock)
     - [ ] `format="avif"` for photos
   - [x] Twitter widget cache lifetime
   - 2026-12-15: 100 on home pages despite image/tree issues
+  - [x] only preload the fonts needed by each page (arts pages only use two)
+  - [ ] shows page: lazy-load iframes
+  - [ ] shows page: facade pattern (load image, replace with iframe on click)
+    - lite-youtube package does this
+    - but maybe on mobile I want to link straight to YouTube? embed is very small
 - a11y
   - 2026-11-24: Lighthouse 88 (compare with before color audit)
   - [x] works non-link
@@ -61,6 +67,7 @@
     - responsive reflow and zoom
     - reduced-motion behavior
     - automated accessibility audit
+  - [ ] shows list: h3 to avoid headline skips
   - [ ] actually test (e.g., `arts/works` needs help)
 - [x] fix `astro check` type errors
 - [x] meta description
@@ -68,8 +75,7 @@
   - yarn npm audit --all --recursive
 - [ ] Link between corresponding code/arts pages (right now the sidebar
       always goes to "words")
+- [ ] reduce (0.6rem?) or remove side panels on narrow viewports
 - [ ] disable side panel links to the same site section
-- [ ] disable nav links to the page you're already on (fixes the
-      `shows` fade-out/fade-in flicker on arts->arts navigation, same
-      root cause as the side panel item above)
+- [ ] disable nav links to the page you're already on (pointless and the transition is slow)
 - [ ] improve semantic markup (header/footer tags, etc.)

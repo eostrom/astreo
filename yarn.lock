@@ -850,27 +850,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@fontsource/noto-serif@npm:^5.3.0":
-  version: 5.3.0
-  resolution: "@fontsource/noto-serif@npm:5.3.0"
-  checksum: 9cdeee904b206078cb1402a6e37072fb043d059748f03b19222ea22302bc939638716e9a0194432c79213bc7063d6790c08e0ad4b399b62ce0f65f9214cba803
-  languageName: node
-  linkType: hard
-
-"@fontsource/roboto-mono@npm:^5.3.0":
-  version: 5.3.0
-  resolution: "@fontsource/roboto-mono@npm:5.3.0"
-  checksum: f76e6273b1019a6420fcb8ed284d14ebc8b307469d98dbcf8497d1d4eec03f5786414064176cc018a67089dc5e9e85b68770ddb5e56d71ecb8b8b1dfd92cd4e9
-  languageName: node
-  linkType: hard
-
-"@fontsource/roboto@npm:^5.3.0":
-  version: 5.3.0
-  resolution: "@fontsource/roboto@npm:5.3.0"
-  checksum: 68420d2c669ba05f0ea466343151c6d2efff85b05cedbf0f990c58635d86035cae5e7c4904db9abc7b9fd21c5ad179788243ec9dff0c30dfab90679ae2d226f9
-  languageName: node
-  linkType: hard
-
 "@humanfs/core@npm:^0.19.2":
   version: 0.19.2
   resolution: "@humanfs/core@npm:0.19.2"
@@ -2254,9 +2233,6 @@ __metadata:
     "@date-fns/tz": "npm:^1.5.0"
     "@eslint/eslintrc": "npm:^3.3.7"
     "@eslint/js": "npm:^10.0.1"
-    "@fontsource/noto-serif": "npm:^5.3.0"
-    "@fontsource/roboto": "npm:^5.3.0"
-    "@fontsource/roboto-mono": "npm:^5.3.0"
     "@types/eslint-plugin-jsx-a11y": "npm:^6"
     "@types/lodash": "npm:^4.17.27"
     "@typescript-eslint/eslint-plugin": "npm:^8.74.0"

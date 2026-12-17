@@ -1,7 +1,5 @@
 ---
-import '@fontsource/noto-serif'
-import '@fontsource/roboto'
-import '@fontsource/roboto-mono'
+import {Font} from 'astro:assets'
 import SkipLink from '../components/SkipLink.astro'
 import 'normalize.css'
 import '../styles/codearts.css'
@@ -26,7 +24,8 @@ export type Props = {
 
 const {title, description} = Astro.props
 const side = 'side' in Astro.props ? Astro.props.side : undefined
-const hideSkipLink = 'hideSkipLink' in Astro.props ? Astro.props.hideSkipLink : false
+const hideSkipLink =
+  'hideSkipLink' in Astro.props ? Astro.props.hideSkipLink : false
 const pageTitle = title ? `${title} – Erik Ostrom` : 'Erik Ostrom'
 ---
 
@@ -38,6 +37,15 @@ const pageTitle = title ? `${title} – Erik Ostrom` : 'Erik Ostrom'
         navigation: auto;
       }
     </style>
+    {/* every page uses Noto Serif in the footer */}
+    <Font
+      cssVariable="--font-noto-serif"
+      preload={[{weight: 400, style: 'normal'}]}
+    />
+    {/* home and code pages use code for display and body text */}
+    <Font cssVariable="--font-roboto" preload={side === 'code' || !side} />
+    {/*  even arts pages use Roboto Mono for the other-side link */}
+    <Font cssVariable="--font-roboto-mono" preload />
     <meta charset="utf-8" />
     <link rel="icon" type="image/png" href="/favicon.png" />
     <meta name="viewport" content="width=device-width" />

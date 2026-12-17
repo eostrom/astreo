@@ -23,13 +23,13 @@
   --space-5: 37px;
   --space-6: 60px;
 
-  --arts-body-font-family: 'Noto Serif', 'Georgia', serif;
-  --arts-display-font-family: 'Noto Serif', 'Georgia', serif;
+  --arts-body-font-family: var(--font-noto-serif);
+  --arts-display-font-family: var(--font-noto-serif);
   --arts-body-fallback-letter-spacing: 0.6px;
-  --code-body-font-family: 'Roboto', 'Helvetica', 'Arial', sans-serif;
+  --code-body-font-family: var(--font-roboto);
   --code-body-word-spacing: 0.1px;
-  --code-display-font-family: 'Roboto Mono', 'Courier New', monospace;
-  --footer-font-family: 'Noto Serif', serif;
+  --code-display-font-family: var(--font-roboto-mono);
+  --footer-font-family: var(--font-noto-serif);
 
   /* OKLCH hues, so midpoints and complements are perceptual */
   --blue-hue: 264;
@@ -142,6 +142,7 @@ code,
 .main.display-only {
   font-family: var(--display-font-family);
   font-style: var(--display-font-style);
+  font-weight: normal;
   color: var(--display-color);
 }
 
@@ -170,7 +171,6 @@ h1,
 .main-heading {
   font-size: var(--fs-5);
   line-height: var(--fs-5);
-  font-weight: normal;
   padding: calc((var(--lh-5) - var(--fs-5)) / 2) 0;
 }
 
