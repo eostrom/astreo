@@ -25,19 +25,21 @@
       - rating C, cleaner than 78% "of those tested by this model." 0.46g, 0.009g cached
   - [x] drop Twitter JS
   - 2026-12-17: Ecograder 52 (62, 100, 0!), WCC E (0.33g, worse than 59%), CarbonThinking B (0.44g/0.009g, cleaner than 79%)
-  - [ ] shrink background image
+  - [x] shrink background image
+  - 2026-12-18: Ecograder 65 (100, 100, 0), WCC A+ (0.01g, cleaner than 99%, despite "bog standard energy"), CarbonThinking A+ (0.01g/0g, cleaner than 99%)
   - [ ] green hosting (Cloudflare?)
     - https://dannymoons.nl/posts/exploring-cloudflare-as-a-vercel-alternative
 - performance
   - 2026-11-24: Lighthouse 96
   - [x] dependency tree – HTML to CSS to fonts
-  - [ ] giant image
+  - [x] giant image
   - [ ] other images
     - [ ] `densities={[1, 2]}` for screenshots (specifically Toneblock)
     - [ ] `format="avif"` for photos
   - [x] Twitter widget cache lifetime
-  - 2026-12-15: 100 on home pages despite image/tree issues
+  - 2026-12-15: 100 on home page despite image/tree issues
   - [x] only preload the fonts needed by each page (arts pages only use two)
+  - 2026-12-18: 100 on home page and Toneblock page, image/tree fixed
   - [ ] shows page: lazy-load iframes
   - [ ] shows page: facade pattern (load image, replace with iframe on click)
     - lite-youtube package does this
