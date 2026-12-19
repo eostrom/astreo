@@ -99,7 +99,6 @@
   --link-color: oklch(0.95 0.206 var(--link-hue));
   --text-color: oklch(1 0 0);
   --footer-text-color: var(--muted-gray); /* homepage, over the photo */
-  --photo-overlay-color: oklch(0 0 0 / 0.8);
   --body-background: oklch(0 0 0);
   --side-label-z-index: 1;
   --background-color: transparent;
@@ -114,12 +113,7 @@
 }
 
 html {
-  background: var(--body-background) center / cover no-repeat fixed;
-  /* translucent layer over overly bright background image */
-  background-image:
-    linear-gradient(var(--photo-overlay-color), var(--photo-overlay-color)),
-    url('/images/accordion.jpg');
-
+  background: var(--body-background);
   color: var(--text-color);
   height: 100%;
   width: 100%;

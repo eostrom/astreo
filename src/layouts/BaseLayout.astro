@@ -1,8 +1,9 @@
 ---
-import {Font} from 'astro:assets'
+import {Font, Image} from 'astro:assets'
 import SkipLink from '../components/SkipLink.astro'
 import 'normalize.css'
 import '../styles/codearts.css'
+import accordion from '../assets/images/accordion-dim.jpg'
 
 export type Props = {
   title: string
@@ -28,6 +29,22 @@ const hideSkipLink =
   'hideSkipLink' in Astro.props ? Astro.props.hideSkipLink : false
 const pageTitle = title ? `${title} – Erik Ostrom` : 'Erik Ostrom'
 ---
+
+<style>
+  .background {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+
+    img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+</style>
 
 <html lang="en">
   <head>
@@ -100,6 +117,15 @@ const pageTitle = title ? `${title} – Erik Ostrom` : 'Erik Ostrom'
   </head>
   <body>
     {!hideSkipLink && side && <SkipLink side={side} />}
+    <div class="background" aria-hidden="true">
+      <Image
+        src={accordion}
+        alt=""
+        widths={[640, 960, 1280, 1600, 1920, 2813]}
+        sizes="100vmax"
+        quality={60}
+      />
+    </div>
     <slot />
   </body>
 </html>
