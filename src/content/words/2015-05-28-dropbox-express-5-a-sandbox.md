@@ -98,8 +98,8 @@ But file counts are boring. In [part 6], we'll choose a file and see
 what's inside it.
 
 [contact]: mailto:code@erikostrom.com
-[part 4]: /code/words/dropbox-express-4-the-dropbox-api
+[part 4]: /code/words/dropbox-express-4-the-dropbox-api/
 [dotenv]: https://www.npmjs.com/package/dotenv
-[part-4-dropbox-app]: /code/words/dropbox-express-4-the-dropbox-api#a-test-app
+[part-4-dropbox-app]: /code/words/dropbox-express-4-the-dropbox-api/#a-test-app
 [dropbox app console]: https://www.dropbox.com/developers/apps
-[part 6]: /code/words/dropbox-express-6-double-dropbox
+[part 6]: /code/words/dropbox-express-6-double-dropbox/

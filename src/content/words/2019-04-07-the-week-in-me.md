@@ -79,11 +79,11 @@ Soon, I hope.
 [oncoming]: https://www.facebook.com/oncomingpro/
 [poppins]: https://www.minnesotafringe.org/event-calendar/five-fifths
 [trio]: https://www.facebook.com/pg/imatrio
-[shows]: https://www.erikostrom.com/arts/shows
+[shows]: https://www.erikostrom.com/arts/shows/
 [huge]: https://www.hugetheater.com
 [spamalot]: https://ordway.org/event/monty-pythons-spamalot/
 [attenborough]: https://www.hugetheater.com/event/attenborough-the-improvised-wildlife-documentary-2019-03-15-2019-04-05/
-[one-brain]: https://www.erikostrom.com/arts/words/one-brain
+[one-brain]: https://www.erikostrom.com/arts/words/one-brain/
 [kenya-ai]: https://www.bbc.com/news/technology-46055595
 [trainers]: https://ethanmarcotte.com/wrote/trainers/
 [web-we-broke]: https://ethanmarcotte.com/wrote/the-web-we-broke/
@@ -91,6 +91,6 @@ Soon, I hope.
 [ramda]: https://ramdajs.com
 [nativescript]: https://www.nativescript.org
 [ns-vue]: https://nsvue-workshop.netlify.com
-[links]: https://www.erikostrom.com/code/links
+[links]: https://www.erikostrom.com/code/links/
 [twitter]: https://twitter.com/erikostrom
 [mealime]: https://www.mealime.com

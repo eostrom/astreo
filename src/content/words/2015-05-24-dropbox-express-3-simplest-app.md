@@ -84,5 +84,5 @@ your browser. It's so beautiful! Take a moment to breathe it all in.
 In [part 4], we'll finally start fetching files from Dropbox.
 
 [contact]: mailto:code@erikostrom.com
-[part 2]: /code/words/dropbox-express-2-zombie-testing
-[part 4]: /code/words/dropbox-express-4-the-dropbox-api
+[part 2]: /code/words/dropbox-express-2-zombie-testing/
+[part 4]: /code/words/dropbox-express-4-the-dropbox-api/

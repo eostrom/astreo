@@ -100,9 +100,9 @@ but I've got time – this book is for readers aged 9 to 12.
 [oncoming]: https://www.oncomingproductions.com/
 [poppins]: https://www.minnesotafringe.org/event-calendar/five-fifths
 [bummertown]: https://www.facebook.com/bummertown/
-[bummertown-run]: https://www.erikostrom.com/arts/shows
+[bummertown-run]: https://www.erikostrom.com/arts/shows/
 [tin-cat]: https://www.facebook.com/tincatland/
-[contact]: https://www.erikostrom.com/code/links
+[contact]: https://www.erikostrom.com/code/links/
 [gatsby]: https://www.gatsbyjs.org
 [lengstorf-quote]: https://twitter.com/erikostrom/status/1117555949831507968
 [firebase]: https://firebase.google.com
@@ -113,7 +113,7 @@ but I've got time – this book is for readers aged 9 to 12.
 [creative enterprise zone]: https://creativeenterprisezone.org
 [railsconf]: https://railsconf.com
 [minnebar]: https://minnestar.org/minnebar/
-[blogs]: https://www.erikostrom.com/code/words/the-feeds-i-read
+[blogs]: https://www.erikostrom.com/code/words/the-feeds-i-read/
 [bokslukaren]: https://www.bokslukaren.com
 [natten-lyser]: https://www.lenasjoberg.com/books/natten-lyser/
 [microsoft translator]: https://www.bing.com/translator?ref=TThis&&text=&from=sv&to=en

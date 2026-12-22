@@ -170,7 +170,7 @@ glad I went. Life is like that sometimes, I guess.
 [bummertown]: https://www.facebook.com/bummertown/
 [impossible salt]: https://www.impossiblesalt.org/
 [mountain-king]: https://www.youtube.com/watch?v=kLp_Hh6DKWc
-[shows page]: https://www.erikostrom.com/arts/shows
+[shows page]: https://www.erikostrom.com/arts/shows/
 [beastie]: https://beastieyall.bandcamp.com
 [wanna-know-instagram]: https://www.instagram.com/p/Byx5yWwniD-/
 [wanna-know]: https://beastieyall.bandcamp.com/track/wanna-know

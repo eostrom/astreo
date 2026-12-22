@@ -85,7 +85,7 @@ a hand blender and it's great. See you next "week."
 [impossible salt]: https://www.impossiblesalt.org/
 [peer gynt]: https://www.norwayhouse.org/calendar/peer-gynt
 [grieg]: https://www.youtube.com/watch?v=wCEzh3MwILY
-[shows page]: https://www.erikostrom.com/arts/shows
+[shows page]: https://www.erikostrom.com/arts/shows/
 [vuetify]: https://vuetifyjs.com
 [svelte]: https://www.erikostrom.com/code/words/svelte-first-impressions/
 [climatechoice]: https://climatechoice.co

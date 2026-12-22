@@ -100,7 +100,7 @@ If that doesn't work for you, try this
 
 [luca-tweet]: https://x.com/Lucapodular/status/1118246025335119874
 [erik-tweet]: https://x.com/erikostrom/status/1118299780315115520
-[rubymine-post]: https://www.erikostrom.com/code/words/ruby-mine-2019-1
+[rubymine-post]: https://www.erikostrom.com/code/words/ruby-mine-2019-1/
 [soueidan]: https://www.sarasoueidan.com
 [soueidan-talk]: https://youtu.be/TbOxPhcVzCc
 [coldfront-2018]: https://2018.coldfront.co

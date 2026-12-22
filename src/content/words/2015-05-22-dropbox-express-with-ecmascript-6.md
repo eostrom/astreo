@@ -100,4 +100,4 @@ In [part 2], we'll start developing the app, test-first.
 [es6]: http://es6-features.org/
 [eslint]: https://eslint.org/
 [async-await]: https://github.com/lukehoban/ecmascript-asyncawait
-[part 2]: /code/words/dropbox-express-2-zombie-testing
+[part 2]: /code/words/dropbox-express-2-zombie-testing/
