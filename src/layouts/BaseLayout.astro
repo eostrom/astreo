@@ -9,8 +9,8 @@ export type Props = {
   title: string
   description?: string
 } &
-  // at present, the only page that has no side is home, and it needs no
-  // skip link because it has no pre-main elements to skip.
+  // at present, the only pages that have no side are home and 404, and they
+  // need no skip link because they have no links before main to skip.
   // if we add a page that has no side but does need a skip link,
   // this type declaration will make us reconsider how to display
   // a skip link without a side.
